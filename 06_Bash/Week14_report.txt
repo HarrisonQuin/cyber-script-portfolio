@@ -1,0 +1,8 @@
+System Triage Report
+Tue, Dec  1, 2026  7:55:38 PM
+Filesystem            Size  Used Avail Use% Mounted on
+C:/Program Files/Git   65G   57G  8.3G  88% /
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
+      756     536     756      11032  cons0     197609 19:55:38 /usr/bin/bash
+      782     756     756       1660  cons0     197609 19:55:38 /usr/bin/ps
+      536       1     536      10880  cons0     197609 18:55:36 /usr/bin/bash
